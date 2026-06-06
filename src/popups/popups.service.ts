@@ -19,7 +19,7 @@ export class PopupsService implements OnApplicationBootstrap {
           status: false,
           title: 'Announcement',
           type: 'mixed',
-          textContent: 'Welcome to Global Eye!',
+          textContent: 'Welcome to Grace International!',
         });
         await this.popupRepository.save(defaultPopup);
         console.log('Default popup initialized');

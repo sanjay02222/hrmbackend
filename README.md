@@ -1,4 +1,4 @@
-# Global Eye HR Management System Backend
+# Grace International HR Management System Backend
 
 A comprehensive NestJS backend for HR management with PostgreSQL, TypeORM, and Swagger documentation.
 
@@ -180,4 +180,4 @@ npm run test:e2e
 
 ## License
 
-This project is private and proprietary to Global Eye.
+This project is private and proprietary to Grace International.

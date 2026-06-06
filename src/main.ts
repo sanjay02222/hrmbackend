@@ -77,8 +77,8 @@ async function bootstrap() {
 
   // Swagger configuration
   const config = new DocumentBuilder()
-    .setTitle('Global Eye HR Management API')
-    .setDescription('API documentation for Global Eye HR Management System')
+    .setTitle('Grace International HR Management API')
+    .setDescription('API documentation for Grace International HR Management System')
     .setVersion('1.0.0')
     .addTag('auth', 'Authentication endpoints')
     .addTag('employees', 'Employee management')

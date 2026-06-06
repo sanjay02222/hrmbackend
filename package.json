@@ -1,8 +1,8 @@
 {
-  "name": "globaleye-backend",
+  "name": "grace-international-backend",
   "version": "1.0.0",
-  "description": "Global Eye HR Management System Backend",
-  "author": "Global Eye Team",
+  "description": "Grace International HR Management System Backend",
+  "author": "Grace International Team",
   "private": true,
   "license": "UNLICENSED",
   "scripts": {

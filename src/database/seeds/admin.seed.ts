@@ -40,14 +40,14 @@ export class AdminSeed {
     // Create default welcome notice
     const noticeRepository = this.dataSource.getRepository(Notice);
     const existingNotice = await noticeRepository.findOne({
-      where: { title: "Welcome to Global Eye HR System" },
+      where: { title: "Welcome to Grace International HR System" },
     });
 
     if (!existingNotice) {
       const welcomeNotice = noticeRepository.create({
-        title: "Welcome to Global Eye HR System",
+        title: "Welcome to Grace International HR System",
         content:
-          "Welcome to the Global Eye HR Management System. This system helps manage employees, attendance, leave requests, and company notices. Please contact IT support for any assistance.",
+          "Welcome to the Grace International HR Management System. This system helps manage employees, attendance, leave requests, and company notices. Please contact IT support for any assistance.",
         type: "General" as any,
         isActive: true,
         priority: 1,
